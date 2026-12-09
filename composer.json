@@ -21,19 +21,19 @@
   "minimum-stability": "dev",
   "prefer-stable": true,
   "require": {
-    "php": "^8.0",
+    "php": "^8.2",
     "ext-curl": "*",
     "ext-dom": "*",
     "ext-libxml": "*",
     "ext-mbstring": "*",
     "ext-json": "*",
     "guzzlehttp/guzzle": "^6.0|^7.0",
-    "illuminate/notifications": "^9.0|^10.0|^11.0|^12.0|^13.0",
-    "illuminate/support": "^9.0|^10.0|^11.0|^12.0|^13.0"
+    "illuminate/notifications": "^11.0|^12.0|^13.0",
+    "illuminate/support": "^11.0|^12.0|^13.0"
   },
   "require-dev": {
     "mockery/mockery": "^1.0",
-    "orchestra/testbench": "^7.0|^8.0|^9.0|^10.0|^11.0",
+    "orchestra/testbench": "^11.0",
     "phpunit/phpunit": "^9.0|^10.4|^11.5|^12.0|^13.0",
     "phpstan/phpstan": "^2.1"
   },
